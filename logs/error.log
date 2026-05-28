@@ -1,0 +1,326 @@
+2026-04-24 12:24:53 [ERROR]: ❌ PostgreSQL connection failed: 
+2026-04-24 13:42:20 [ERROR]: Email send failed to test@test.com: connect ECONNREFUSED 127.0.0.1:587
+2026-04-24 22:26:38 [ERROR]: Login error: secretOrPrivateKey must have a value
+2026-04-24 22:27:12 [ERROR]: Login error: secretOrPrivateKey must have a value
+2026-04-24 22:28:49 [ERROR]: Email send failed to test2@test.com: connect ECONNREFUSED 127.0.0.1:587
+2026-04-24 22:29:38 [ERROR]: Login error: secretOrPrivateKey must have a value
+2026-04-24 22:36:26 [ERROR]: Login error: secretOrPrivateKey must have a value
+2026-04-24 22:45:08 [ERROR]: Login error: secretOrPrivateKey must have a value
+2026-04-24 23:03:22 [ERROR]: Unhandled error: undefined
+2026-04-24 23:06:20 [ERROR]: Unhandled error: undefined
+2026-04-24 23:17:58 [ERROR]: Unhandled error: undefined
+2026-04-24 23:20:46 [ERROR]: Unhandled error: undefined
+2026-04-24 23:20:49 [ERROR]: Unhandled error: undefined
+2026-04-24 23:23:57 [ERROR]: Unhandled error: undefined
+2026-04-25 12:25:31 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:25:31 [ERROR]: Scan 722c659f-fff2-40cb-81f4-411672c76c34 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:25:31 [ERROR]: Scan job 1 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:25:36 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:25:36 [ERROR]: Scan 722c659f-fff2-40cb-81f4-411672c76c34 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:25:36 [ERROR]: Scan job 1 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:25:52 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:25:52 [ERROR]: Scan 722c659f-fff2-40cb-81f4-411672c76c34 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:25:52 [ERROR]: Scan job 1 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:42:21 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:42:21 [ERROR]: Scan 7bfcff3a-4431-4c65-8250-75be12446de2 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:42:21 [ERROR]: Scan job 2 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:42:26 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:42:26 [ERROR]: Scan 7bfcff3a-4431-4c65-8250-75be12446de2 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:42:26 [ERROR]: Scan job 2 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:42:41 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:42:41 [ERROR]: Scan 7bfcff3a-4431-4c65-8250-75be12446de2 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:42:41 [ERROR]: Scan job 2 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:51:48 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:51:48 [ERROR]: Scan 8f5882cd-8f02-49f8-ae2b-daae7b1ec3e6 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:51:48 [ERROR]: Scan job 3 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:51:53 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:51:53 [ERROR]: Scan 8f5882cd-8f02-49f8-ae2b-daae7b1ec3e6 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:51:53 [ERROR]: Scan job 3 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:52:08 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:52:08 [ERROR]: Scan 8f5882cd-8f02-49f8-ae2b-daae7b1ec3e6 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:52:08 [ERROR]: Scan job 3 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:56:42 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:56:42 [ERROR]: Scan 812c026a-6461-4acc-bec5-6734335c9b9b failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:56:42 [ERROR]: Scan job 4 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:56:47 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:56:47 [ERROR]: Scan 812c026a-6461-4acc-bec5-6734335c9b9b failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:56:47 [ERROR]: Scan job 4 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:57:03 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:57:03 [ERROR]: Scan 812c026a-6461-4acc-bec5-6734335c9b9b failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 12:57:03 [ERROR]: Scan job 4 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 2 Got: 640 Expected: 224
+ index: 3 Got: 640 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 13:06:26 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 3 Got: 224 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 13:06:26 [ERROR]: Scan 4622db4f-fc44-4390-bd3b-489036d033b3 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 3 Got: 224 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 13:06:26 [ERROR]: Scan job 5 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 3 Got: 224 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 13:06:31 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 3 Got: 224 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 13:06:31 [ERROR]: Scan 4622db4f-fc44-4390-bd3b-489036d033b3 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 3 Got: 224 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 13:06:31 [ERROR]: Scan job 5 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 3 Got: 224 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 13:06:47 [ERROR]: AI inference error: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 3 Got: 224 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 13:06:47 [ERROR]: Scan 4622db4f-fc44-4390-bd3b-489036d033b3 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 3 Got: 224 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 13:06:47 [ERROR]: Scan job 5 failed: Got invalid dimensions for input: args_0 for the following indices
+ index: 1 Got: 3 Expected: 224
+ index: 3 Got: 224 Expected: 3
+ Please fix either the inputs/outputs or the model.
+2026-04-25 13:12:49 [ERROR]: Scan f677ca77-a867-40c3-bdd2-210a742cf94a failed: notificationService.createNotification is not a function
+2026-04-25 13:12:50 [ERROR]: Scan job 6 failed: notificationService.createNotification is not a function
+2026-04-25 13:12:50 [ERROR]: Report generation failed for f677ca77-a867-40c3-bdd2-210a742cf94a: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:12:51 [ERROR]: Report generation failed for f677ca77-a867-40c3-bdd2-210a742cf94a: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:12:51 [ERROR]: Report generation failed for f677ca77-a867-40c3-bdd2-210a742cf94a: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:12:55 [ERROR]: Scan f677ca77-a867-40c3-bdd2-210a742cf94a failed: notificationService.createNotification is not a function
+2026-04-25 13:12:55 [ERROR]: Scan job 6 failed: notificationService.createNotification is not a function
+2026-04-25 13:12:56 [ERROR]: Report generation failed for f677ca77-a867-40c3-bdd2-210a742cf94a: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:12:57 [ERROR]: Report generation failed for f677ca77-a867-40c3-bdd2-210a742cf94a: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:12:57 [ERROR]: Report generation failed for f677ca77-a867-40c3-bdd2-210a742cf94a: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:13:10 [ERROR]: Scan f677ca77-a867-40c3-bdd2-210a742cf94a failed: notificationService.createNotification is not a function
+2026-04-25 13:13:10 [ERROR]: Scan job 6 failed: notificationService.createNotification is not a function
+2026-04-25 13:13:12 [ERROR]: Report generation failed for f677ca77-a867-40c3-bdd2-210a742cf94a: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:13:13 [ERROR]: Report generation failed for f677ca77-a867-40c3-bdd2-210a742cf94a: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:13:13 [ERROR]: Report generation failed for f677ca77-a867-40c3-bdd2-210a742cf94a: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:22:11 [ERROR]: Report generation failed for c06e17ac-c815-403e-b30a-69dd716a6de9: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:22:12 [ERROR]: Report generation failed for c06e17ac-c815-403e-b30a-69dd716a6de9: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:22:13 [ERROR]: Report generation failed for c06e17ac-c815-403e-b30a-69dd716a6de9: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:31:56 [ERROR]: Report generation failed for dd62468d-f0dd-4c77-a41e-48e13df2f759: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:31:56 [ERROR]: Report generation failed for dd62468d-f0dd-4c77-a41e-48e13df2f759: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-25 13:31:57 [ERROR]: Report generation failed for dd62468d-f0dd-4c77-a41e-48e13df2f759: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 13:54:37 [ERROR]: Email send failed to newtest@test.com: connect ECONNREFUSED 127.0.0.1:587
+2026-04-26 14:01:56 [ERROR]: Email send failed to test@test.com: connect ECONNREFUSED 127.0.0.1:587
+2026-04-26 14:39:28 [ERROR]: Report generation failed for e01fd4d5-4d7d-4af8-a896-c74d9ae2f9cd: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 14:39:29 [ERROR]: Report generation failed for e01fd4d5-4d7d-4af8-a896-c74d9ae2f9cd: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 14:39:29 [ERROR]: Report generation failed for e01fd4d5-4d7d-4af8-a896-c74d9ae2f9cd: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 14:47:41 [ERROR]: Report generation failed for 16392018-1f6c-4f82-96e1-427ce013d8fe: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 14:47:42 [ERROR]: Report generation failed for 16392018-1f6c-4f82-96e1-427ce013d8fe: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 14:47:43 [ERROR]: Report generation failed for 16392018-1f6c-4f82-96e1-427ce013d8fe: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 14:49:50 [ERROR]: Report generation failed for 2aef2114-84ff-4a51-98d6-6196f41293ae: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 14:49:51 [ERROR]: Report generation failed for 2aef2114-84ff-4a51-98d6-6196f41293ae: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 14:49:52 [ERROR]: Report generation failed for 2aef2114-84ff-4a51-98d6-6196f41293ae: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 14:56:03 [ERROR]: Report generation failed for 696b3e2d-18f0-477a-93c8-081bac5f2d27: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 14:56:03 [ERROR]: Report generation failed for 696b3e2d-18f0-477a-93c8-081bac5f2d27: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 14:56:04 [ERROR]: Report generation failed for 696b3e2d-18f0-477a-93c8-081bac5f2d27: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 15:07:12 [ERROR]: Report generation failed for 7d6c7b36-e923-4fb1-9bfb-bd468d65d395: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 15:07:13 [ERROR]: Report generation failed for 7d6c7b36-e923-4fb1-9bfb-bd468d65d395: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 15:07:14 [ERROR]: Report generation failed for 7d6c7b36-e923-4fb1-9bfb-bd468d65d395: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 19:54:52 [ERROR]: Report generation failed for 81c92555-4a09-44db-990c-d10a2a105cea: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 19:54:52 [ERROR]: Report generation failed for 81c92555-4a09-44db-990c-d10a2a105cea: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 19:54:53 [ERROR]: Report generation failed for 81c92555-4a09-44db-990c-d10a2a105cea: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 19:58:44 [ERROR]: Report generation failed for d9579b54-1aad-4f2f-a74f-018785965e3c: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 19:58:45 [ERROR]: Report generation failed for d9579b54-1aad-4f2f-a74f-018785965e3c: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-04-26 19:58:46 [ERROR]: Report generation failed for d9579b54-1aad-4f2f-a74f-018785965e3c: there is no unique or exclusion constraint matching the ON CONFLICT specification
+2026-05-07 15:01:13 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-07 15:01:13 [ERROR]: Unhandled error: Request Timeout Request Timeout
+2026-05-07 15:01:25 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-07 15:01:25 [ERROR]: Unhandled error: Request Timeout Request Timeout
+2026-05-07 15:07:35 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-07 15:07:35 [ERROR]: Unhandled error: Request Timeout Request Timeout
+2026-05-07 15:17:56 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-07 15:17:56 [ERROR]: Unhandled error: Request Timeout Request Timeout
+2026-05-07 15:34:36 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-07 15:34:36 [ERROR]: Unhandled error: Request Timeout Request Timeout
+2026-05-07 16:02:48 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-07 16:02:48 [ERROR]: Unhandled error: Request Timeout Request Timeout
+2026-05-07 16:16:27 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-07 16:16:27 [ERROR]: Unhandled error: Request Timeout Request Timeout
+2026-05-07 16:21:30 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-07 16:21:30 [ERROR]: Unhandled error: Request Timeout Request Timeout
+2026-05-07 16:28:41 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-07 16:28:41 [ERROR]: Unhandled error: Request Timeout Request Timeout
+2026-05-07 16:47:56 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-07 16:47:56 [ERROR]: Unhandled error: Request Timeout Request Timeout
+2026-05-07 16:55:43 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-07 16:55:43 [ERROR]: Unhandled error: Request Timeout Request Timeout
+2026-05-07 23:11:23 [ERROR]: Email send failed to test@test.com: connect ECONNREFUSED 127.0.0.1:587
+2026-05-08 00:53:17 [ERROR]: Unhandled error: Invalid file type. Only JPG, PNG, HEIC allowed. Invalid file type. Only JPG, PNG, HEIC allowed.
+Error: Invalid file type. Only JPG, PNG, HEIC allowed.
+    at fileFilter (D:\CRACKDETECTX-main\src\config\cloudinary.js:46:8)
+    at wrappedFileFilter (D:\CRACKDETECTX-main\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (D:\CRACKDETECTX-main\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:519:28)
+    at HeaderParser.cb (D:\CRACKDETECTX-main\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (D:\CRACKDETECTX-main\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (D:\CRACKDETECTX-main\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (D:\CRACKDETECTX-main\node_modules\streamsearch\lib\sbmh.js:219:14)
+    at SBMH.push (D:\CRACKDETECTX-main\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (D:\CRACKDETECTX-main\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-05-08 01:26:25 [ERROR]: Email send failed to test@test.com: connect ECONNREFUSED 127.0.0.1:587
+2026-05-26 00:44:48 [ERROR]: Unhandled error: Invalid file type. Only JPG, PNG, HEIC allowed. Invalid file type. Only JPG, PNG, HEIC allowed.
+Error: Invalid file type. Only JPG, PNG, HEIC allowed.
+    at fileFilter (D:\CRACKDETECTX-main\src\config\cloudinary.js:46:8)
+    at wrappedFileFilter (D:\CRACKDETECTX-main\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (D:\CRACKDETECTX-main\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:519:28)
+    at HeaderParser.cb (D:\CRACKDETECTX-main\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (D:\CRACKDETECTX-main\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (D:\CRACKDETECTX-main\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (D:\CRACKDETECTX-main\node_modules\streamsearch\lib\sbmh.js:219:14)
+    at SBMH.push (D:\CRACKDETECTX-main\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (D:\CRACKDETECTX-main\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-05-26 00:47:53 [ERROR]: Unhandled Rejection: [object Object]
+2026-05-26 00:47:53 [ERROR]: Unhandled error: getaddrinfo EAI_AGAIN api.cloudinary.com getaddrinfo EAI_AGAIN api.cloudinary.com
+Error: getaddrinfo EAI_AGAIN api.cloudinary.com
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:120:26)
